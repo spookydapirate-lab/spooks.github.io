@@ -31,6 +31,13 @@ nav a {
   font-weight: bold;
 }
 
+.academic-img {
+  transform: scale(0.4);
+  transform-origin: top left;
+  max-width: 100%;
+  height: auto;
+}
+
 section {
   max-width: 800px;
   margin: 32px auto;
