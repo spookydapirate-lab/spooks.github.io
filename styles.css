@@ -2,7 +2,7 @@
   box-sizing: border-box;
 }
 
-.academic-img {
+academic-img {
   transform: scale(0.4);
   transform-origin: top left; /* optional: keeps it anchored from the top-left */
   max-width: 100%;
