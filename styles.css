@@ -2,13 +2,6 @@
   box-sizing: border-box;
 }
 
-academic-img {
-  transform: scale(0.4);
-  transform-origin: top left; /* optional: keeps it anchored from the top-left */
-  max-width: 100%;
-  height: auto;
-}
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
